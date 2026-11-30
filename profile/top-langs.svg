@@ -15,21 +15,25 @@
   <text x="24" y="90">Python</text>
   <text x="456" y="90" text-anchor="end" class="value">90.0%</text>
   <rect x="24" y="98" width="432" height="5" rx="2.5" fill="var(--track)"/>
-  <rect x="24" y="98" width="388.99" height="5" rx="2.5" fill="#3572A5"/>
+  <rect x="24" y="98" width="388.90" height="5" rx="2.5" fill="#3572A5"/>
   <text x="24" y="122">JavaScript</text>
-  <text x="456" y="122" text-anchor="end" class="value">7.7%</text>
+  <text x="456" y="122" text-anchor="end" class="value">7.6%</text>
   <rect x="24" y="130" width="432" height="5" rx="2.5" fill="var(--track)"/>
-  <rect x="24" y="130" width="33.21" height="5" rx="2.5" fill="#f1e05a"/>
+  <rect x="24" y="130" width="32.89" height="5" rx="2.5" fill="#f1e05a"/>
   <text x="24" y="154">CSS</text>
   <text x="456" y="154" text-anchor="end" class="value">1.5%</text>
   <rect x="24" y="162" width="432" height="5" rx="2.5" fill="var(--track)"/>
-  <rect x="24" y="162" width="6.63" height="5" rx="2.5" fill="#663399"/>
+  <rect x="24" y="162" width="6.56" height="5" rx="2.5" fill="#663399"/>
   <text x="24" y="186">HTML</text>
   <text x="456" y="186" text-anchor="end" class="value">0.7%</text>
   <rect x="24" y="194" width="432" height="5" rx="2.5" fill="var(--track)"/>
-  <rect x="24" y="194" width="2.93" height="5" rx="2.5" fill="#e34c26"/>
-  <text x="24" y="218">Dockerfile</text>
+  <rect x="24" y="194" width="2.90" height="5" rx="2.5" fill="#e34c26"/>
+  <text x="24" y="218">PowerShell</text>
   <text x="456" y="218" text-anchor="end" class="value">0.1%</text>
   <rect x="24" y="226" width="432" height="5" rx="2.5" fill="var(--track)"/>
-  <rect x="24" y="226" width="0.24" height="5" rx="2.5" fill="#384d54"/>
+  <rect x="24" y="226" width="0.51" height="5" rx="2.5" fill="#012456"/>
+  <text x="24" y="250">Dockerfile</text>
+  <text x="456" y="250" text-anchor="end" class="value">0.1%</text>
+  <rect x="24" y="258" width="432" height="5" rx="2.5" fill="var(--track)"/>
+  <rect x="24" y="258" width="0.24" height="5" rx="2.5" fill="#384d54"/>
 </svg>
